@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glam Nail Art Studio</title>
+
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5T8XXNKNZD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5T8XXNKNZD');
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f3e9ec;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(45deg, #ff69b4, #ff1493);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to right, #ff69b4, #ffc0cb);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 2.5em;
+}
+
+.btn {
+  background: white;
+  color: #ff1493;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* SECTION */
+.section {
+  padding: 35px 20px;
+}
+
+.section h2 {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+/* GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 0 40px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: 0.4s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* SERVICES */
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 18px;
+  border-radius: 15px;
+  width: 240px;
+  text-align: center;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+footer {
+  background: #ff1493;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* POPUP */
+.popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-content {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  width: 300px;
+  animation: popupAnim 0.3s ease;
+}
+
+.close-btn {
+  float: right;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.popup-content button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: #ff1493;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+@keyframes popupAnim {
+  from { transform: scale(0.7); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>💅 Glam Nail Art Studio</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#services">Services</a>
+    <a href="about.html">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Luxury Nail Art Experience ✨</h1>
+  <p>Beautiful nails designed just for you</p>
+  <button class="btn" onclick="bookNow()">Book Appointment</button>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="section">
+  <h2>Trending Nail Designs 💖</h2>
+  <div class="gallery">
+    <img src="images/nail1.jpeg">
+    <img src="images/nail2.jpeg">
+    <img src="images/nail3.jpeg">
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section">
+  <h2>Our Services 💅</h2>
+  <div class="card-container">
+    <div class="card">
+      <h3>Gel Nails</h3>
+      <p>Shiny and long-lasting nails</p>
+    </div>
+    <div class="card">
+      <h3>Acrylic Nails</h3>
+      <p>Strong and stylish extensions</p>
+    </div>
+    <div class="card">
+      <h3>Bridal Nail Art</h3>
+      <p>Perfect for your big day</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <h2>Contact Us 📞</h2>
+  <p>Email: glamnails@example.com</p>
+  <p>Phone: +91 98765 43210</p>
+</section>
+
+<footer>
+  <p>© 2026 Glam Nail Art Studio</p>
+</footer>
+
+<!-- POPUP -->
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <span class="close-btn" onclick="closePopup()">&times;</span>
+    <h2>💖 Appointment Booked!</h2>
+    <p>✨ Thank you for choosing Glam Nail Art Studio 💅</p>
+    <p>We’ll contact you soon! 📞</p>
+    <button onclick="closePopup()">OK 😊</button>
+  </div>
+</div>
+
+<script>
+function bookNow() {
+  document.getElementById("popup").style.display = "flex";
+
+  gtag('event', 'book_appointment_click', {
+    'event_category': 'engagement',
+    'event_label': 'Book Button'
+  });
+}
+
+function closePopup() {
+  document.getElementById("popup").style.display = "none";
+}
+</script>
+
+</body>
+</html>
